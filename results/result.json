@@ -1,0 +1,17 @@
+{
+ "name": "sslb_vader",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "seg-probe val mIoU (19 classes)",
+ "value": 0.2041,
+ "chance": 0.1503,
+ "first10_loss": 3.43651,
+ "last10_loss": 2.08717,
+ "gpu_h": 0.072,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 13:28",
+ "notes": "VADeR (Pinheiro et al. 2020): pixel-level InfoNCE - each cell of one view vs all cells of the other view's momentum map (tau 0.2), positive = the cell nearest in source coordinates (< 0.7 cell); pre-training 4000 steps x 32; probe 1500 steps, 5027 train / 2981 val frames; seed 777"
+}
